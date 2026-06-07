@@ -59,6 +59,7 @@
    
     <div>
    	 <%
+   	 //ACTUALIZAR Y ELIMINAR EL MAINCONTROLLER Y TRAER DESDE LA CAPA SERVICIOS, 
 	response.sendRedirect("MainController");
 	%>	
     </div>

@@ -16,7 +16,7 @@ public record Estudiante(
 		LocalDate fechaNacimiento,
 		BigDecimal becaConcedida,
 		LocalDate fechaAlta,
-		int facultadId) {
+		int facultadId ) {
 
 	
 }
